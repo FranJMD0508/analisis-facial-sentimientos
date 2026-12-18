@@ -45,7 +45,9 @@ Partimos del mismo ejemplo de Keras que usamos en [perros vs. gatos](https://git
 
 ## Video de demostración
 
-[Ver video](ENLACE_VIDEO)
+[![Video de demostración](https://img.youtube.com/vi/Ko_HFNf_rBk/hqdefault.jpg)](https://youtu.be/Ko_HFNf_rBk)
+
+Prueba en vivo del modelo con la cámara web haciendo distintas expresiones: https://youtu.be/Ko_HFNf_rBk
 
 ## Créditos
 
