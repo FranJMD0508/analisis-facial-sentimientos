@@ -1,0 +1,12 @@
+# Dataset y modelos entrenados
+fer2013/
+*.keras
+*.h5
+*.zip
+
+# Archivos de la demo
+foto.jpg
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
